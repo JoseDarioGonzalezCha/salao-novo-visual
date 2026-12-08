@@ -9,7 +9,7 @@
 | CA-02 `noindex, nofollow` | ✅ | Meta presente. |
 | CA-03 Nada sem fonte | ✅ | Números na página: horários e "30 anos" (página do salão), R. Dr. Amadeu da Luz 206, CEP 89010-160, (47) 99151-1987. Sem "R$", sem nota, sem equipe. Segunda "Sob consulta" e domingo "Fechado" marcados como suposição na spec. |
 | CA-04 Nada copiado | ✅ | 6 imagens do Unsplash; nome em texto, sem logo; texto "sobre" reescrito. |
-| CA-05 WhatsApp correto | ✅ parcial | 7 links para `wa.me/5547991511987`, o mesmo número do link de WhatsApp do salão. ⚠️ **Conta não conferida no WhatsApp Web** (Chrome não conectado). Nada foi enviado. |
+| CA-05 WhatsApp correto | ✅ parcial | 7 links para `wa.me/5547991511987`, o mesmo número do link de WhatsApp do salão. Conta confirmada pelo José (ver Publicação). |
 | CA-06 360 e 1280 px | ✅ | Sem rolagem lateral nem sobreposição; tela de 390 px conferida em imagem. |
 | CA-07 Console | ✅ | 0 erros e 0 avisos do próprio site nas 9 larguras. |
 | CA-08 6 serviços, sem preço/promessa | ✅ | Busca por "garant", "100%", "definitiv", "resultado", "R$": nada. |
@@ -33,4 +33,4 @@
 - **Endereço:** https://salao-novo-visual.onrender.com (Render, site estático, pasta `public`, deploy automático a cada push na `main`). Aprovado pelo José em 08/12/2026, ao mandar o repositório.
 - **Repositório:** github.com/JoseDarioGonzalezCha/salao-novo-visual (privado).
 - **CA-17 Mapa e links com a página publicada:** ✅ Conferido no navegador do Claude: as 6 fotos do Unsplash carregam; Playfair Display e Manrope carregam; o mapa mostra o pino "Salão Novo Visual" na R. Dr. Amadeu da Luz, 206; `noindex, nofollow` presente; 7 links de WhatsApp; sem rolagem horizontal no notebook.
-- **Ainda pendente:** confirmar a conta de WhatsApp de (47) 99151-1987 (José).
+- **Conta de WhatsApp:** ✅ confirmada pelo José em 08/12/2026. O WhatsApp mostra a conta como +55 47 9151-1987 (formato antigo, sem o 9 extra), que é o padrão das contas criadas antes do nono dígito. O link `wa.me/5547991511987` chega a essa conta. Nada foi enviado.
