@@ -20,8 +20,17 @@
 | CA-14 Flutuante × horários e endereço | ✅ | Nada sob o botão em 320, 360 e 390 px (após o ajuste P2 "Sob consulta"). |
 | CA-15 Toque ≥ 44 px | ✅ | Nenhum link ou botão visível abaixo de 44 px. |
 | CA-16 Mensagem por botão | ✅ | 4 mensagens, conforme a spec. |
-| CA-17 Mapa e links | ⏳ | Conferir depois de publicar (fotos, fontes, mapa e link do Maps pelo cid). |
+| CA-17 Mapa e links | ✅ | Conferido na página publicada (ver Publicação). |
 
 **Não testado:** fotos, fontes e mapa carregados (bloqueados no ambiente de teste), leitor de tela, celular físico, conta de WhatsApp.
 
 **Conferido em 08/12/2026:** o botão "QUERO AGENDAR" da página do salão ainda aponta para `wa.me/47991511987` (sem o 55).
+
+---
+
+# Publicação — 08/12/2026
+
+- **Endereço:** https://salao-novo-visual.onrender.com (Render, site estático, pasta `public`, deploy automático a cada push na `main`). Aprovado pelo José em 08/12/2026, ao mandar o repositório.
+- **Repositório:** github.com/JoseDarioGonzalezCha/salao-novo-visual (privado).
+- **CA-17 Mapa e links com a página publicada:** ✅ Conferido no navegador do Claude: as 6 fotos do Unsplash carregam; Playfair Display e Manrope carregam; o mapa mostra o pino "Salão Novo Visual" na R. Dr. Amadeu da Luz, 206; `noindex, nofollow` presente; 7 links de WhatsApp; sem rolagem horizontal no notebook.
+- **Ainda pendente:** confirmar a conta de WhatsApp de (47) 99151-1987 (José).
