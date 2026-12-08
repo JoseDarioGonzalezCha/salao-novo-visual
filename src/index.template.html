@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Salão Novo Visual · Protótipo de demonstração</title>
+  <meta name="description" content="Protótipo de demonstração do site do Salão Novo Visual, no Centro de Blumenau. Não é o site oficial.">
+  <meta name="theme-color" content="#13363D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css?v=1.0.0">
+</head>
+<body class="bg-marfim font-sans text-petroleo antialiased">
+
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-14 focus:z-[60] focus:rounded-full focus:bg-petroleo focus:px-5 focus:py-3 focus:text-marfim">Pular para o conteúdo</a>
+
+  <!-- RF-01 · Faixa de demonstração (fixa no topo) -->
+  <div role="note" aria-label="Aviso de protótipo" class="faixa sticky top-0 z-50 border-b border-rose/30 bg-petroleo px-4 py-2 text-center text-[13px] leading-snug text-nevoa">
+    <strong class="font-semibold text-marfim">Protótipo de demonstração</strong><span class="faixa-curta"> · não é o site oficial</span><span class="faixa-longa"> feito por José González · não é o site oficial do Salão Novo Visual</span>
+  </div>
+
+  <header class="border-b border-petroleo/10 bg-marfim">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
+      <a href="#inicio" class="flex min-h-[44px] items-baseline gap-2 font-display text-[24px] font-semibold leading-none md:text-[26px]">
+        Novo Visual<span class="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-terracota">Salão</span>
+      </a>
+      <nav aria-label="Seções" class="hidden md:block">
+        <ul class="flex gap-7 text-[15px] font-medium text-suave">
+          <li><a class="inline-flex min-h-[44px] items-center hover:text-terracota" href="#servicos">Serviços</a></li>
+          <li><a class="inline-flex min-h-[44px] items-center hover:text-terracota" href="#sobre">Sobre</a></li>
+          <li><a class="inline-flex min-h-[44px] items-center hover:text-terracota" href="#galeria">Galeria</a></li>
+          <li><a class="inline-flex min-h-[44px] items-center hover:text-terracota" href="#horarios">Horários e endereço</a></li>
+          <li><a class="inline-flex min-h-[44px] items-center hover:text-terracota" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="{{WA_GERAL}}" target="_blank" rel="noopener" class="btn-linha so-desktop px-5 py-2 text-sm">WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
+    </div>
+    <nav aria-label="Seções" class="nav-movel border-t border-petroleo/10 md:hidden">
+      <ul class="mx-auto flex max-w-6xl justify-between px-5 text-sm font-medium text-suave">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- RF-02 · Hero -->
+    <section id="inicio" class="overflow-x-clip">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-8 md:grid-cols-2 md:gap-14 md:pb-24 md:pt-14">
+        <div>
+          <p class="eyebrow">Salão de beleza · Centro, Blumenau</p>
+          <h1 class="mt-4 font-display text-[44px] font-semibold leading-[1.04] md:text-[50px] lg:text-[64px]">Salão <span class="italic text-terracota">Novo Visual</span></h1>
+          <p class="mt-5 text-[21px] font-semibold leading-snug md:text-[23px]">Há 30 anos cuidando de você.</p>
+          <p class="mt-4 max-w-md text-[17px] leading-relaxed text-suave">Coloração, corte, alisamento, unhas e maquiagem na Rua Dr. Amadeu da Luz, no Centro de Blumenau.</p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="{{WA_GERAL}}" target="_blank" rel="noopener" class="btn-zap" id="cta-hero">
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>
+              Agendar pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span>
+            </a>
+            <a href="#servicos" class="btn-linha">Ver serviços</a>
+          </div>
+        </div>
+        <figure class="relative mx-auto w-full max-w-[480px]">
+          <div class="arco hidden md:block" aria-hidden="true"></div>
+          <img class="relative aspect-[4/5] w-full rounded-t-[240px] rounded-b-[28px] object-cover"
+               src="{{IMG_HERO}}&amp;w=800&amp;h=1000"
+               srcset="{{IMG_HERO}}&amp;w=480&amp;h=600 480w, {{IMG_HERO}}&amp;w=800&amp;h=1000 800w"
+               sizes="(min-width: 768px) 480px, 100vw" width="800" height="1000" fetchpriority="high"
+               alt="{{ALT_HERO}}">
+          <div class="selo" aria-hidden="true">
+            <span class="font-display text-[40px] font-semibold leading-none md:text-[46px]">30</span>
+            <span class="mt-1 text-[11px] font-bold uppercase tracking-[0.18em] text-rose">anos</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- RF-03 · Serviços -->
+    <section id="servicos" class="py-16 md:py-24" aria-labelledby="titulo-servicos">
+      <div class="mx-auto max-w-6xl px-5">
+        <p class="eyebrow">O que fazemos</p>
+        <h2 id="titulo-servicos" class="titulo mt-3">Serviços</h2>
+        <p class="mt-3 max-w-xl text-[17px] leading-relaxed text-suave">Valores e horários livres pelo WhatsApp.</p>
+
+        <ul class="mt-10 grid gap-5 md:grid-cols-3">
+          <li class="flex flex-col rounded-3xl border border-petroleo/10 bg-white p-7">
+            <h3 class="font-display text-[28px] font-semibold leading-none">Cabelo</h3>
+            <p class="mt-3 leading-relaxed text-suave">Da cor ao corte, para mudar ou para manter.</p>
+            <ul class="mt-5 flex-1 space-y-2 text-[16px]">
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Coloração</li>
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Corte</li>
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Alisamento</li>
+            </ul>
+            <a class="link-texto mt-5 self-start" href="{{WA_CABELO}}" target="_blank" rel="noopener">Agendar cabelo<span class="sr-only"> (abre em nova aba)</span></a>
+          </li>
+          <li class="flex flex-col rounded-3xl border border-petroleo/10 bg-white p-7">
+            <h3 class="font-display text-[28px] font-semibold leading-none">Unhas</h3>
+            <p class="mt-3 leading-relaxed text-suave">Cuidado com as mãos e os pés.</p>
+            <ul class="mt-5 flex-1 space-y-2 text-[16px]">
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Manicure</li>
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Pedicure</li>
+            </ul>
+            <a class="link-texto mt-5 self-start" href="{{WA_UNHAS}}" target="_blank" rel="noopener">Agendar unhas<span class="sr-only"> (abre em nova aba)</span></a>
+          </li>
+          <li class="flex flex-col rounded-3xl border border-petroleo/10 bg-white p-7">
+            <h3 class="font-display text-[28px] font-semibold leading-none">Maquiagem</h3>
+            <p class="mt-3 leading-relaxed text-suave">Para o dia a dia ou para uma ocasião especial.</p>
+            <ul class="mt-5 flex-1 space-y-2 text-[16px]">
+              <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Maquiagem</li>
+            </ul>
+            <a class="link-texto mt-5 self-start" href="{{WA_MAQUIAGEM}}" target="_blank" rel="noopener">Agendar maquiagem<span class="sr-only"> (abre em nova aba)</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RF-08 · Sobre o salão -->
+    <section id="sobre" class="bg-nude py-14 md:py-20" aria-labelledby="titulo-sobre">
+      <div class="mx-auto grid max-w-6xl gap-8 px-5 md:grid-cols-2 md:gap-14">
+        <div>
+          <p class="eyebrow">Sobre o salão</p>
+          <h2 id="titulo-sobre" class="titulo mt-3">30 anos no Centro de Blumenau</h2>
+          <p class="mt-5 max-w-lg text-[17px] leading-relaxed text-suave">Mais do que um horário marcado, o Novo Visual quer criar uma relação com cada cliente: que você chegue, se sinta acolhida e saia confiante.</p>
+        </div>
+        <ul class="grid content-start gap-4 text-[16px] md:pt-12">
+          <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Agendamento pelo WhatsApp</li>
+          <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Aberto de terça a sábado</li>
+          <li class="flex gap-3"><span class="marca" aria-hidden="true"></span>Entrada, estacionamento e banheiro acessíveis para cadeira de rodas</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RF-04 · Galeria -->
+    <section id="galeria" class="escuro bg-petroleo py-16 text-marfim md:py-24" aria-labelledby="titulo-galeria">
+      <div class="mx-auto max-w-6xl px-5">
+        <p class="eyebrow">Ambiente e trabalhos</p>
+        <h2 id="titulo-galeria" class="titulo mt-3">Galeria</h2>
+
+        <div class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+          <figure class="col-span-2 aspect-[4/3] overflow-hidden rounded-3xl bg-petroleoClaro md:row-span-2 md:aspect-auto">
+            <img class="h-full w-full object-cover" loading="lazy" width="800" height="800"
+                 src="{{IMG_G1}}&amp;w=800&amp;h=800"
+                 srcset="{{IMG_G1}}&amp;w=600&amp;h=450 600w, {{IMG_G1}}&amp;w=800&amp;h=800 800w"
+                 sizes="(min-width: 768px) 50vw, 100vw"
+                 alt="{{ALT_G1}}">
+          </figure>
+          <figure class="aspect-square overflow-hidden rounded-3xl bg-petroleoClaro">
+            <img class="h-full w-full object-cover" loading="lazy" width="500" height="500" src="{{IMG_G2}}&amp;w=500&amp;h=500"
+                 alt="{{ALT_G2}}">
+          </figure>
+          <figure class="aspect-square overflow-hidden rounded-3xl bg-petroleoClaro">
+            <img class="h-full w-full object-cover" loading="lazy" width="500" height="500" src="{{IMG_G3}}&amp;w=500&amp;h=500"
+                 alt="{{ALT_G3}}">
+          </figure>
+          <figure class="aspect-square overflow-hidden rounded-3xl bg-petroleoClaro">
+            <img class="h-full w-full object-cover" loading="lazy" width="500" height="500" src="{{IMG_G4}}&amp;w=500&amp;h=500"
+                 alt="{{ALT_G4}}">
+          </figure>
+          <figure class="aspect-square overflow-hidden rounded-3xl bg-petroleoClaro">
+            <img class="h-full w-full object-cover" loading="lazy" width="500" height="500" src="{{IMG_G5}}&amp;w=500&amp;h=500"
+                 alt="{{ALT_G5}}">
+          </figure>
+        </div>
+        <p class="mt-4 text-sm text-nevoa">Imagens ilustrativas de banco gratuito (Unsplash). No site oficial entram as fotos do Novo Visual, com a sua autorização.</p>
+      </div>
+    </section>
+
+    <!-- RF-05 · Horários e localização -->
+    <section id="horarios" class="py-16 md:py-24" aria-labelledby="titulo-horarios">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2 md:gap-14">
+        <div>
+          <p class="eyebrow">Visite a gente</p>
+          <h2 id="titulo-horarios" class="titulo mt-3">Horários e endereço</h2>
+
+          <table class="tabela-horarios mt-8 w-full text-[16px]">
+            <caption class="sr-only">Horário de funcionamento</caption>
+            <tbody class="divide-y divide-petroleo/10">
+              <tr><th scope="row" class="py-3 text-left font-medium">Segunda</th><td class="py-3 text-suave">Sob consulta</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Terça</th><td class="py-3">9h às 20h</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Quarta</th><td class="py-3">9h às 20h</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Quinta</th><td class="py-3">9h às 20h</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Sexta</th><td class="py-3">9h às 20h</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Sábado</th><td class="py-3">9h às 16h</td></tr>
+              <tr><th scope="row" class="py-3 text-left font-medium">Domingo</th><td class="py-3 text-suave">Fechado</td></tr>
+            </tbody>
+          </table>
+
+          <address class="mt-8 not-italic leading-relaxed">
+            <strong class="font-semibold">R. Dr. Amadeu da Luz, 206</strong><br>
+            Centro, Blumenau - SC<br>
+            89010-160
+          </address>
+          <a class="link-texto mt-2" href="{{MAPS_LINK}}" target="_blank" rel="noopener">Abrir no Google Maps<span class="sr-only"> (abre em nova aba)</span></a>
+        </div>
+        <div class="mapa-caixa min-h-[320px] overflow-hidden rounded-3xl bg-nude">
+          <div class="mapa-reserva" aria-hidden="true">
+            <p class="font-display text-[22px] font-semibold leading-tight">R. Dr. Amadeu da Luz, 206<br>Centro, Blumenau</p>
+            <a class="btn-linha" href="{{MAPS_LINK}}" target="_blank" rel="noopener" tabindex="-1">Ver no Google Maps</a>
+          </div>
+          <iframe title="Mapa com a localização do Salão Novo Visual"
+                  src="{{MAPS_EMBED}}"
+                  class="h-full min-h-[320px] w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RF-06 · Rodapé com contato -->
+  <footer id="contato" class="bg-petroleo pb-28 pt-16 text-marfim md:pb-16">
+    <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-3">
+      <div>
+        <p class="font-display text-[28px] font-semibold leading-none">Novo Visual</p>
+        <p class="mt-3 text-nevoa">Salão de beleza no Centro de Blumenau, há 30 anos.</p>
+      </div>
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-[0.2em] text-rose">Contato</h2>
+        <ul class="mt-2">
+          <li><a class="inline-flex min-h-[44px] items-center underline decoration-rose/40 underline-offset-4 hover:decoration-rose" href="{{WA_GERAL}}" target="_blank" rel="noopener">WhatsApp (47) 99151-1987<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li><a class="inline-flex min-h-[44px] items-center underline decoration-rose/40 underline-offset-4 hover:decoration-rose" href="https://www.instagram.com/novovisualbnu/" target="_blank" rel="noopener">Instagram @novovisualbnu<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li><a class="inline-flex min-h-[44px] items-center underline decoration-rose/40 underline-offset-4 hover:decoration-rose" href="https://www.facebook.com/novovisualbnu" target="_blank" rel="noopener">Facebook<span class="sr-only"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-[0.2em] text-rose">Endereço</h2>
+        <p class="mt-4 leading-relaxed">R. Dr. Amadeu da Luz, 206<br>Centro, Blumenau - SC<br>89010-160</p>
+      </div>
+    </div>
+    <div class="mx-auto mt-12 max-w-6xl border-t border-marfim/15 px-5 pt-6 text-sm text-nevoa">
+      <p>Protótipo de demonstração feito por José González. Não é o site oficial do Salão Novo Visual. Imagens ilustrativas: Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- RF-07 · Botão flutuante de WhatsApp -->
+  <a href="{{WA_GERAL}}" target="_blank" rel="noopener"
+     id="zap-flutuante" class="flutuante fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center gap-2 rounded-full bg-zap font-semibold text-white shadow-lg shadow-black/30 hover:bg-zapEscuro sm:w-auto sm:px-5"
+     aria-label="Agendar pelo WhatsApp (abre em nova aba)">
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+  <script src="js/main.js?v=1.0.0" defer></script>
+
+</body>
+</html>

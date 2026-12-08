@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+@layer base {
+  :focus-visible { outline: 3px solid #9C3F2C; outline-offset: 3px; border-radius: 6px; }
+  .escuro :focus-visible, footer :focus-visible, .faixa :focus-visible { outline-color: #E9A99B; }
+  section[id] { scroll-margin-top: 5.5rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+}
+
+/* ---------- Componentes ---------- */
+@layer components {
+  /* Botão principal: um por tela (constituição, seção 2) */
+  .btn-zap {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-zap px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-zapEscuro;
+    min-height: 48px;
+  }
+  /* Secundário: contorno */
+  .btn-linha {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-petroleo/30 px-6 py-3 text-[15px] font-semibold text-petroleo transition-colors hover:border-terracota hover:text-terracota;
+    min-height: 48px;
+  }
+  .escuro .btn-linha { @apply border-rose/50 text-marfim hover:border-rose hover:text-rose; }
+  /* Terciário: texto */
+  .link-texto {
+    @apply inline-flex items-center gap-1 font-semibold text-terracota underline decoration-terracota/40 underline-offset-4 hover:decoration-terracota;
+    min-height: 44px;
+  }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.2em] text-terracota; }
+  .escuro .eyebrow { @apply text-rose; }
+  .titulo { @apply font-display text-[34px] font-semibold leading-tight md:text-[46px]; }
+  .marca { @apply mt-[9px] h-px w-4 shrink-0 bg-terracota; }
+  .escuro .marca { @apply bg-rose; }
+}
+
+/* ---------- Faixa de protótipo (RF-01) ---------- */
+.faixa-longa { display: none; }
+@media (min-width: 640px) { .faixa-curta { display: none; } .faixa-longa { display: inline; } }
+
+/* ---------- Menu do celular: área de toque de 44 px ---------- */
+.nav-movel a { display: flex; align-items: center; min-height: 44px; padding: 0 .25rem; }
+header nav a { white-space: nowrap; }
+
+/* Botão secundário do cabeçalho só a partir de 768 px */
+.so-desktop { display: none; }
+@media (min-width: 768px) { .so-desktop { display: inline-flex; white-space: nowrap; } }
+
+/* ---------- Selo "30 anos" no hero ---------- */
+.selo { position: absolute; left: -1rem; bottom: 1.5rem; width: 7.5rem; height: 7.5rem; border-radius: 9999px; background: #13363D; color: #FAF6F1; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 0 0 6px #FAF6F1; text-align: center; }
+@media (max-width: 767px) { .selo { left: .75rem; bottom: .75rem; width: 6.25rem; height: 6.25rem; } }
+.arco { position: absolute; right: -2.5rem; top: -2.5rem; width: 11rem; height: 11rem; border-radius: 9999px; border: 2px solid #E9A99B; }
+
+/* ---------- Horários (RF-05): valor junto ao dia ---------- */
+.tabela-horarios th { width: 8.5rem; }
+.tabela-horarios td { text-align: left; }
+
+/* ---------- Mapa com camada de reserva ---------- */
+.mapa-caixa { position: relative; }
+.mapa-reserva { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; padding: 1.5rem; text-align: center; }
+.mapa-caixa iframe { position: relative; z-index: 1; }
+
+/* ---------- Botão flutuante (RF-07) ---------- */
+.flutuante { transition: opacity .2s, transform .2s; }
+.flutuante.oculto { opacity: 0; transform: translateY(1rem); pointer-events: none; visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .flutuante { transition: none; } }
+
+/* Celular estreito: faixa em 1 linha e horários longe do botão flutuante */
+@media (max-width: 374px) {
+  .faixa { font-size: 12px; padding-left: .5rem; padding-right: .5rem; }
+  .tabela-horarios th { width: 6.5rem; }
+}

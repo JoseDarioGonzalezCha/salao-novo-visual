@@ -1,0 +1,101 @@
+{
+ "320": {
+  "sw": 320,
+  "faixa_h": 34,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "360": {
+  "sw": 360,
+  "faixa_h": 34,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "390": {
+  "sw": 390,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "430": {
+  "sw": 430,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "768": {
+  "sw": 768,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "1024": {
+  "sw": 1024,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "1280": {
+  "sw": 1280,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "1440": {
+  "sw": 1440,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ },
+ "1920": {
+  "sw": 1920,
+  "faixa_h": 35,
+  "h1_overflow": false,
+  "toque_pequeno": [],
+  "float_topo": false,
+  "float_fim": "hidden",
+  "max_primarios": 1,
+  "sobreposicao_horarios_endereco": [],
+  "console": []
+ }
+}
